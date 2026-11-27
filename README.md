@@ -1,8 +1,8 @@
 # Soufien Hidouri
 
-Lead full-stack engineer in Paris. I design and ship production web applications, from the interface to the API, and I bring generative AI in where it is useful: assistants, agents, and workflow automation.
+Lead full-stack engineer in Paris. I run Pixsand Labs, a consulting company working with luxury, pharmaceutical, and technology companies.
 
-12 years of experience. Seven of them as front-end lead on [disneylandparis.com](https://www.disneylandparis.com). Freelance for large companies and startups.
+I design and ship production web applications, from the interface to the API, and I bring generative AI in where it is useful: assistants, agents, and workflow automation. 12 years of experience, including seven as front-end lead on [disneylandparis.com](https://www.disneylandparis.com).
 
 ## Focus
 
